@@ -1,0 +1,24 @@
+{
+  "name": "Game telemetry blocklist",
+  "description": "Blocklist for AdGuard Home",
+  "homepage": "https://github.com/pmagixc/AdGuardHome-Blocklists",
+  "license": "GPLv3",
+  "version": "1.0.0",
+  "sources": [
+    {
+      "name": "Game telemetry blocklist",
+      "source": "src/game-telemetry.txt",
+      "type": "adblock",
+      "transformations": [
+        "TrimLines",
+        "RemoveEmptyLines"
+      ]
+    }
+  ],
+  "transformations": [
+    "Deduplicate",
+    "Compress",
+    "Validate",
+    "InsertFinalNewLine"
+  ]
+}

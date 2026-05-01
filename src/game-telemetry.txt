@@ -1,0 +1,20 @@
+! Genshin Impact (OS)
+||ys-log-upload-os.hoyoverse.com^
+||minor-api-os.hoyoverse.com^
+||log-upload-os.hoyoverse.com^
+||sdk-log-upload-os.hoyoverse.com^
+||abtest-api-data-sg.hoyoverse.com^
+||apm-log-upload-os.hoyoverse.com^
+||sg-public-data-api.hoyoverse.com^
+||sdk-os-static.hoyoverse.com^
+||abtest-api-data.mihoyo.com^
+||apm-api.mihoyo.com^
+||apm-log-upload.mihoyo.com^
+||apm-log-upload-v6.mihoyo.com^
+||h5log-api-dualstack.mihoyo.com^
+||minor-api.mihoyo.com^
+||sdk-log-upload.mihoyo.com^
+||ys-log-upload.mihoyo.com^
+||cnuspider.yuanshen.com^
+||overseauspider.yuanshen.com^
+||osuspider.yuanshen.com^

@@ -1,0 +1,34 @@
+!
+! Title: Game telemetry blocklist
+! Description: Blocklist for AdGuard Home
+! Version: 1.0.0
+! Homepage: https://github.com/pmagixc/AdGuardHome-Blocklists
+! License: GPLv3
+! Last modified: 2026-05-01T17:34:39.749Z
+!
+! Compiled by @adguard/hostlist-compiler v2.1.0
+!
+!
+! Source name: Game telemetry blocklist
+! Source: src/game-telemetry.txt
+!
+! Genshin Impact (OS)
+||ys-log-upload-os.hoyoverse.com^
+||minor-api-os.hoyoverse.com^
+||log-upload-os.hoyoverse.com^
+||sdk-log-upload-os.hoyoverse.com^
+||abtest-api-data-sg.hoyoverse.com^
+||apm-log-upload-os.hoyoverse.com^
+||sg-public-data-api.hoyoverse.com^
+||sdk-os-static.hoyoverse.com^
+||abtest-api-data.mihoyo.com^
+||apm-api.mihoyo.com^
+||apm-log-upload.mihoyo.com^
+||apm-log-upload-v6.mihoyo.com^
+||h5log-api-dualstack.mihoyo.com^
+||minor-api.mihoyo.com^
+||sdk-log-upload.mihoyo.com^
+||ys-log-upload.mihoyo.com^
+||cnuspider.yuanshen.com^
+||overseauspider.yuanshen.com^
+||osuspider.yuanshen.com^
